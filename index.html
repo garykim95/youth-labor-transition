@@ -1,122 +1,132 @@
 <!DOCTYPE html>
 <html lang="ko"><head><meta charset="utf-8">
 <title>청년층 노동시장 이행 심층분석</title>
-<meta name="claude:search" content="국가데이터처 '2017~2024년 소득이동통계 청년층 노동시장 이행기 분석 결과'를 재구성한 한국어 심층분석 페이지. 진입·성장·정착 10개 지표를 성별, 5개 권역, 수도권·비수도권 이동형태별 차트와 표로 비교하고 시사점과 해석 유의사항을 정리함.">
+<meta name="claude:search" content="국가데이터처 '2017~2024년 소득이동통계 청년층 노동시장 이행기 분석 결과'를 재구성한 한국어 심층분석 페이지. 진입·성장·정착 10개 지표를 성별, 5개 권역, 수도권·비수도권 이동형태별 차트와 표로 비교하고 시사점과 해석 유의사항을 정리함. 상단 목차로 이동함.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<meta name="description" content="2017년 만 22~39세 청년을 8년간 추적한 국가데이터처 통계를 성별·권역·이동형태별로 분석함.">
+<meta property="og:title" content="청년층 노동시장 이행 심층분석"><meta property="og:description" content="청년 취업의 문턱은 낮아졌으나 소득 사다리는 제자리">
+<meta name="theme-color" content="#4fb3e8" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#14486b" media="(prefers-color-scheme:dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1c2e);--ink:light-dark(#10223a,#e9f1f9);--sub:light-dark(#4b5c71,#a9bacd);--line:light-dark(#d5dee8,#2b3d54);--sky:light-dark(#4fb3e8,#14486b);--tint:light-dark(#e3f3fc,#16293f);--m:light-dark(#1f6fc4,#4a96e6);--f:light-dark(#e8590c,#e8692a);--n:light-dark(#8596a8,#7689a0)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1c2e);--ink:light-dark(#10223a,#e9f1f9);--sub:light-dark(#465870,#a9bacd);--line:light-dark(#d0dbe6,#2f435c);--sky:light-dark(#4fb3e8,#14486b);--tint:light-dark(#e6f4fc,#16293f);--m:light-dark(#1f6fc4,#4a96e6);--f:light-dark(#e8590c,#e8692a);--n:light-dark(#75879a,#8296ad);--bad:light-dark(#ffd9c2,#6b3010);--out:cubic-bezier(.23,1,.32,1)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word}
-.w{max-width:1180px;margin:auto;padding:0 20px}section{padding:56px 0}.tint{background:var(--tint)}
-h1{font-size:clamp(32px,4.6vw,50px);line-height:1.15;margin:0 0 18px;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(24px,3vw,32px);line-height:1.25;margin:0 0 12px;letter-spacing:-.015em;text-wrap:balance}h3{font-size:18px;margin:0 0 6px;line-height:1.4}
-p{margin:0 0 12px;max-width:70ch}ul{margin:0;padding-left:1.1em}li{margin:0 0 8px;max-width:72ch}
-small,.note{font-size:14px;color:var(--sub)}.note{margin-top:16px}a{color:inherit;text-underline-offset:3px}
-.scroll{overflow-x:auto}svg{display:block;width:100%}svg text{font-family:inherit;fill:var(--ink)}
-.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:0 0 14px}.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "IBM Plex Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:break-word;font-variant-numeric:tabular-nums}
+::selection{background:var(--ink);color:var(--bg)}
+.w{max-width:1180px;margin:auto;padding:0 20px}section{padding:72px 0 64px}.tint{background:var(--tint)}
+h1{font-size:clamp(31px,4.6vw,52px);line-height:1.16;margin:0 0 20px;font-weight:700;letter-spacing:-.025em}h1 span{display:inline-block}
+h2{font-size:clamp(24px,3vw,34px);line-height:1.28;margin:0 0 12px;letter-spacing:-.02em;text-wrap:balance}h3{font-size:18px;margin:0 0 6px;line-height:1.45}
+p{margin:0 0 12px;max-width:44em;text-wrap:pretty}ul{margin:0;padding-left:1.1em}li{margin:0 0 10px;max-width:44em;text-wrap:pretty}li::marker{color:var(--n)}
+small,.note{font-size:14px;line-height:1.6;color:var(--sub)}.note{margin-top:20px;max-width:56em}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:4px}@media(hover:hover){a:hover{text-decoration-thickness:2px}}
+.scroll{overflow-x:auto;overscroll-behavior-x:contain}svg{display:block;width:100%}svg text{font-family:inherit;fill:var(--ink)}svg[tabindex]{border-radius:6px;cursor:crosshair;touch-action:pan-y}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:0 0 14px}.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}.key .o::before{background:none;box-shadow:inset 0 0 0 2px var(--c)}.key .x::before{display:none}
 .bar{height:14px;border-radius:0 4px 4px 0;background:var(--c)}
-:focus-visible{outline:3px solid var(--f);outline-offset:2px}
-#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);padding:7px 10px;border-radius:6px;font-size:14px;line-height:1.45;white-space:pre;display:none}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
+button,select{font:inherit;min-height:44px;padding:8px 16px;border:1px solid var(--n);border-radius:8px;background-color:var(--bg);color:var(--ink);touch-action:manipulation}
+button{cursor:pointer;transition:transform 140ms var(--out),background-color 140ms ease}button:active{transform:scale(.97)}@media(hover:hover){button:hover{background-color:var(--tint)}.tint button:hover{background-color:color-mix(in srgb,var(--bg),var(--sky) 22%)}}
+button[aria-pressed=true],.tint button[aria-pressed=true]{background-color:var(--ink);color:var(--bg);border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--f);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:8px;z-index:10;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px}.skip:focus{left:12px}
+#tip{position:fixed;left:0;top:0;z-index:9;pointer-events:none;background:var(--ink);color:var(--bg);padding:8px 12px;border-radius:8px;font-size:14px;line-height:1.5;white-space:pre;opacity:0;transition:opacity 125ms var(--out)}#tip.on{opacity:1}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 48px}@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr);gap:28px}.two>ul+ul{margin-top:-18px}section{padding:52px 0 44px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{:root{color-scheme:light}body{font-size:12px}nav,.skip,.ctl{display:none!important}section{padding:18px 0}.hero{padding:16px 0!important}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}.sm>div,.two>div,.rows>div,tr{break-inside:avoid}}
+</style></head><body><a class="skip" href="#main">본문으로 건너뛰기</a>
 <style>
-.hero{background:var(--sky);padding:44px 0 40px}.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:44px;align-items:center}
+.hero{background:var(--sky);padding:48px 0 44px}.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:center}
 .hero p{font-size:17px}.hero small{color:inherit}.hero figure{margin:0}.hero figcaption{font-weight:600;margin-bottom:8px}
-.figs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:1px solid var(--line)}.figs div{padding:22px 16px 22px 0}
-.figs b{display:block;font-size:34px;line-height:1.1;letter-spacing:-.02em}.figs span{display:block;font-size:15px;line-height:1.45;margin-top:6px}.figs small{display:block}
-.sum{columns:2;column-gap:44px}.sum li{break-inside:avoid;margin-bottom:12px}@media(max-width:760px){.sum{columns:1}}
-@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr);gap:28px}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.figs div{padding:14px 12px 14px 0}.figs div:last-child{grid-column:1/-1}}
+@media(max-width:860px){.hero{padding:32px 0}.hero .w{grid-template-columns:minmax(0,1fr);gap:28px}}
+nav{background:var(--bg);border-bottom:1px solid var(--line);z-index:5}nav .w{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;overscroll-behavior-x:contain}nav a{flex:none;display:block;padding:12px 12px 10px;font-size:15px;text-decoration:none;color:var(--sub);border-bottom:3px solid transparent}nav a:first-child{margin-left:-12px}nav a:hover{color:var(--ink)}nav a[aria-current]{color:var(--ink);font-weight:600;border-color:var(--ink)}nav a:focus-visible{outline-offset:-4px}
+@media(min-width:900px){nav{position:sticky;top:0}}
 </style>
 <header class="hero"><div class="w"><div>
-<h1>청년 취업의 문턱은 낮아졌으나 소득 사다리는 제자리</h1>
+<h1>청년 취업의 문턱은 낮아졌으나 <span>소득 사다리는 제자리</span></h1>
 <p>2017년 만 22~39세 청년을 2024년까지 8년간 추적한 국가데이터처 통계를 10개 지표로 재구성하여 분석함. 미취업 탈출과 취업 유지는 개선된 반면, 고소득계층으로 올라서는 비율은 매년 10% 내외에서 정체됨.</p>
 <small>원자료: 국가데이터처 「2017~2024년 소득이동통계 청년층 노동시장 이행기 분석 결과」(2026.12.21.)</small></div>
-<figure><figcaption>2017년 100명 중 같은 상태를 계속 유지한 청년(%)</figcaption><svg id="hero" height="320" role="img" aria-label="8년 연속 유지 비율: 등록취업 77.1%, 고소득 50.5%, 저소득 18.9%"></svg></figure>
+<figure><figcaption>2017년 100명 중 같은 상태를 계속 유지한 청년(%)</figcaption><svg id="hero" height="330" role="img" tabindex="0" aria-label="8년 연속 유지 비율. 등록취업 77.1%, 고소득 50.5%, 저소득 18.9%. 좌우 화살표로 연도별 값 확인"></svg></figure>
 </div></header>
-<div class="w"><div class="figs">
-<div><b>16.2%</b><span>8년 내내 미취업</span><small>2017년 등록미취업자 기준</small></div>
-<div><b>18.9%</b><span>8년 내내 저소득</span><small>여자 23.9%, 남자 14.7%</small></div>
-<div><b>9.7%</b><span>고소득계층 진입률</span><small>2018년 9.9%</small></div>
-<div><b>50.5%</b><span>8년 내내 고소득</span><small>여자 40.9%, 남자 54.2%</small></div>
-<div><b>77.1%</b><span>8년 내내 취업</span><small>여자 69.1%, 남자 83.3%</small></div>
-</div></div>
+<nav aria-label="목차"><div class="w"><a href="#summary">요약</a><a href="#stages">단계별 지표</a><a href="#trend">7년 변화</a><a href="#timing">탈출 시점</a><a href="#gender">성별</a><a href="#region">권역</a><a href="#move">지역이동</a><a href="#policy">시사점</a><a href="#caveats">유의사항</a></div></nav>
+<main id="main">
+<style>.rows{border-top:2px solid var(--ink);margin-top:22px}.rows>div{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:4px 40px;padding:18px 0;border-bottom:1px solid var(--line)}.rows h3{margin:0;font-size:19px}.rows p{margin:0}@media(max-width:700px){.rows>div{grid-template-columns:minmax(0,1fr)}}</style>
+<section id="summary"><div class="w"><h2>다섯 가지 발견</h2><div class="rows">
+<div><h3><a href="#trend">진입은 개선, 상향 이동은 정체</a></h3><p>미취업 탈출률은 35.1%&#8288;에서 37.1%&#8288;로 오르고 취업 이탈률은 6.5%&#8288;에서 4.7%&#8288;로 내렸으나, 양질의 일자리 진입률은 9.2%&#8288;로 변동 없음.</p></div>
+<div><h3><a href="#timing">벗어나는 시점은 초기에 집중</a></h3><p>8년 안에 미취업을 한 번이라도 벗어난 청년의 65%&#8288;가 첫 2년 안에 벗어남.</p></div>
+<div><h3><a href="#gender">성별 격차가 권역 격차보다 큼</a></h3><p>10개 지표 중 9개에서 남녀 차이가 5개 권역 간 최대 차이를 웃돌고, 나머지 1개는 같음.</p></div>
+<div><h3><a href="#region">대경권은 진입이 어렵고, 자리 잡으면 오래 유지</a></h3><p>미취업·저소득 지속률이 가장 높으면서 고소득 지속률(53.5%)&#8288;도 가장 높음.</p></div>
+<div><h3><a href="#move">비수도권행은 고소득 진입은 높고 정착은 낮음</a></h3><p>고소득 진입률(10.6%)&#8288;은 이동형태 중 최고이나, 8년 취업 지속률(69.0%)&#8288;은 최저임.</p></div>
+</div></div></section>
 
-<section><div class="w"><h2>요약: 다섯 가지 발견</h2>
-<ul class="sum">
-<li><b>진입은 개선, 상향 이동은 정체.</b> 미취업 탈출률은 35.1%에서 37.1%로 오르고 취업 이탈률은 6.5%에서 4.7%로 내렸으나, 양질의 일자리 진입률은 9.2%로 변동 없음.</li>
-<li><b>벗어나는 시점은 초기에 집중.</b> 8년 안에 미취업을 한 번이라도 벗어난 청년의 65%가 첫 2년 안에 벗어남.</li>
-<li><b>성별 격차가 권역 격차보다 큼.</b> 10개 지표 중 9개에서 남녀 차이가 5개 권역 간 최대 차이를 웃돌고, 나머지 1개는 같음.</li>
-<li><b>대경권은 진입이 어렵고, 자리 잡으면 오래 유지.</b> 미취업·저소득 지속률이 가장 높으면서 고소득 지속률(53.5%)도 가장 높음.</li>
-<li><b>비수도권행은 고소득 진입은 높고 정착은 낮음.</b> 고소득 진입률(10.6%)은 이동형태 중 최고이나, 8년 취업 지속률(69.0%)은 최저임.</li>
-</ul></div></section>
+<style>.st{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px;margin-top:24px}.st>div{border-top:3px solid var(--ink);padding-top:12px}.st h3{margin-bottom:14px}.st dl{margin:0}.st dt{display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-size:15px}.st dt b{font-size:22px;letter-spacing:-.02em}.st dd{margin:4px 0 20px}.db{position:relative;height:12px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 2px no-repeat;margin:0 6px}.db i{position:absolute;top:0;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px var(--tint)}.db u{position:absolute;top:4px;height:4px;background:var(--n)}.st dd small{display:block;margin-top:3px}@media(max-width:960px){.st{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.st{grid-template-columns:minmax(0,1fr);gap:16px}}</style>
+<section id="stages" class="tint"><div class="w"><h2>진입에서 정착까지, 네 단계의 현재 위치</h2><p>숫자는 전체 청년, 점은 남녀 값임. 두 점 사이가 길수록 남녀 격차가 큼.</p>
+<div class="key"><span style="--c:var(--m)">남자</span><span style="--c:var(--f)">여자</span></div><div class="st" id="st"></div>
+<p class="note">지속률은 2017년 해당 집단이 8년 연속 같은 상태를 유지한 비율, 탈출·이탈·진입률은 2023년에서 2024년 사이의 변화임. 가로축은 0~100%&#8288;임.</p></div></section>
 
-<style>.sm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:8px 0 20px}@media(max-width:960px){.sm{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.sm{grid-template-columns:minmax(0,1fr)}}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 44px}@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}</style>
-<section class="tint"><div class="w"><h2>들어가는 문은 넓어졌으나 올라가는 계단은 그대로임</h2>
-<div class="key"><span style="--c:var(--n)">전체</span><span style="--c:var(--m)">남자</span><span style="--c:var(--f)">여자</span></div>
+<style>.sm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;margin:22px 0 24px}@media(max-width:1000px){.sm{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.sm{grid-template-columns:minmax(0,1fr)}}details{margin-top:16px}summary{cursor:pointer;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}table{border-collapse:collapse;width:100%;font-size:15px}th,td{padding:10px 8px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}th:first-child{text-align:left;font-weight:400}thead th,thead th:first-child{border-bottom:2px solid var(--ink);font-weight:600}</style>
+<section id="trend"><div class="w"><h2>들어가는 문은 넓어졌으나 올라가는 계단은 그대로임</h2>
 <div class="sm" id="sm"></div>
 <div class="two"><ul>
-<li>미취업 탈출률은 2022년 39.1%까지 오른 뒤 2년간 37.1%에 머묾. 2018년 대비 개선분의 절반이 되돌려진 상태임.</li>
+<li>미취업 탈출률은 2022년 39.1%&#8288;까지 오른 뒤 2년간 37.1%&#8288;에 머묾. 2018년 대비 개선분의 절반이 되돌려진 상태임.</li>
 <li>전년 등록미취업 청년은 약 214만 명에서 141만 명으로 감소함(탈출자와 유지자의 합). 탈출률 상승보다 미취업 집단 자체의 축소가 큰 변화임.</li></ul><ul>
 <li>고소득계층 진입자는 2018년과 2024년 모두 약 72만 명임. 진입 규모가 7년간 늘지 않음.</li>
-<li>고소득 진입률의 남녀 격차는 6.2%p에서 4.4%p로 축소됨. 다만 여자 상승(+0.7%p)보다 남자 하락(-1.1%p)의 기여가 더 큼.</li></ul></div>
+<li>고소득 진입률의 남녀 격차는 6.2%p&#8288;에서 4.4%p&#8288;로 축소됨. 다만 여자 상승(+0.7%p)&#8288;보다 남자 하락(-1.1%p)&#8288;의 기여가 더 큼.</li></ul></div>
+<details><summary>연도별 수치 표로 보기</summary><div class="scroll" tabindex="0" role="region" aria-label="연도별 수치 표"><table id="ts" style="min-width:620px"></table></div></details>
 <p class="note">연도는 비교연도 기준임(2024년은 2023→2024년). 세로축 범위는 지표마다 다름.</p></div></section>
 
-<style>.yr{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:7px 10px;align-items:center;font-size:15px}.yr div{display:flex;align-items:center;gap:8px}.yr i{display:block;height:16px;border-radius:0 4px 4px 0;background:var(--n)}.yr i.hot{background:var(--ink)}</style>
-<section><div class="w"><h2>첫 2년이 지나면 벗어나는 속도가 빠르게 둔화됨</h2>
+<style>.yr{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:7px 10px;align-items:center;font-size:15px}.yr div{display:flex;align-items:center;gap:8px}.yr i{display:block;height:16px;border-radius:0 4px 4px 0;background:var(--n)}.yr i.hot{background:var(--ink)}.yr .hot+b{font-weight:700}.yr b{font-weight:400}</style>
+<section id="timing" class="tint"><div class="w"><h2>첫 2년이 지나면 벗어나는 속도가 빠르게 둔화됨</h2>
 <p>직전 연도까지 같은 상태에 남아 있던 청년 가운데 그해 처음 벗어난 비율임. 첫해에는 셋 중 한 명 이상이 벗어나지만, 8년째에는 여덟 명 중 한 명 안팎에 그침.</p>
-<div class="two" id="haz" style="margin:22px 0"></div>
-<ul><li>미취업은 첫 2년 동안 100명 중 55명이 벗어나고, 이후 5년 동안 추가로 벗어난 인원은 29명임.</li>
-<li>둔화의 원인은 두 갈래로 해석 가능함. 장기화 자체가 재진입을 어렵게 할 가능성과, 취업이 쉬운 사람이 먼저 빠져나가고 어려운 사람이 남는 구성 효과임. 이 통계만으로는 구분할 수 없음.</li>
-<li>저소득계층에서 벗어난 것이 곧 상향 이동은 아님. 중간소득 진입뿐 아니라 미취업 전환도 포함될 수 있음.</li></ul></div></section>
+<div class="two" id="haz" style="margin:26px 0 28px"></div>
+<div class="two"><ul><li>미취업은 첫 2년 동안 100명 중 55명이 벗어나고, 이후 5년 동안 추가로 벗어난 인원은 29명임.</li>
+<li>저소득계층에서 벗어난 것이 곧 상향 이동은 아님. 중간소득 진입뿐 아니라 미취업 전환도 포함될 수 있음.</li></ul>
+<ul><li>둔화의 원인은 두 갈래로 해석 가능함. 장기화 자체가 재진입을 어렵게 할 가능성과, 취업이 쉬운 사람이 먼저 빠져나가고 어려운 사람이 남는 구성 효과임. 이 통계만으로는 구분할 수 없음.</li></ul></div></div></section>
 
-<style>.gap{display:grid;grid-template-columns:minmax(130px,220px) minmax(0,1fr);gap:16px 18px;align-items:center;margin:18px 0}.gap .r{display:grid;gap:3px}.gap .r div{display:flex;align-items:center;gap:8px;font-size:14px;line-height:1.2}@media(max-width:560px){.gap{grid-template-columns:minmax(0,1fr);gap:4px}.gap .r{margin-bottom:12px}}</style>
-<section class="tint"><div class="w"><h2>지역보다 성별에 따른 차이가 더 큼</h2>
+<style>.side{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:56px;align-items:start;margin-top:24px}.side>ul{border-top:2px solid var(--ink);padding-top:18px}@media(min-width:900px){.side>ul{position:sticky;top:80px}}@media(max-width:899px){.side{grid-template-columns:minmax(0,1fr);gap:24px}}.gap{display:grid;grid-template-columns:minmax(120px,180px) minmax(0,1fr);gap:16px 18px;align-items:center}.gap .r{display:grid;gap:3px}.gap .r div{display:flex;align-items:center;gap:8px;font-size:14px;line-height:1.2}@media(max-width:560px){.gap{grid-template-columns:minmax(0,1fr);gap:4px}.gap .r{margin-bottom:12px}}</style>
+<section id="gender"><div class="w"><h2>지역보다 성별에 따른 차이가 더 큼</h2>
 <p>각 지표에서 남녀 차이와, 5개 권역 중 최고·최저의 차이를 나란히 비교함(%p). 권역은 다섯 집단의 최대 폭이므로 지역 차이가 크게 잡히는 비교임에도 성별 격차가 더 큼.</p>
-<div class="key"><span style="--c:var(--ink)">남녀 격차</span><span style="--c:var(--n)">권역 간 최대 격차</span></div>
-<div class="gap" id="gap"></div>
+<div class="side"><div><div class="key"><span style="--c:var(--ink)">남녀 격차</span><span style="--c:var(--n)">권역 간 최대 격차</span></div>
+<div class="gap" id="gap"></div></div>
 <ul><li>격차가 가장 큰 단계는 정착기임. 취업 지속률 14.2%p, 양질의 일자리 지속률 14.0%p, 고소득 지속률 13.3%p 차이가 남.</li>
-<li>여자는 진입 여건이 개선되고 있으나 유지에서 뒤처짐. 8년째에도 취업 지속률의 연간 감소폭(-3.4%)이 남자(-1.4%)의 두 배를 넘음.</li>
-<li>원자료에는 혼인·출산·육아 정보가 없어, 이탈 사유는 별도 자료로 확인할 필요가 있음.</li></ul></div></section>
+<li>여자는 진입 여건이 개선되고 있으나 유지에서 뒤처짐. 8년째에도 취업 지속률의 연간 감소폭(-3.4%)&#8288;이 남자(-1.4%)&#8288;의 두 배를 넘음.</li>
+<li>원자료에는 혼인·출산·육아 정보가 없어, 이탈 사유는 별도 자료로 확인할 필요가 있음.</li></ul></div></div></section>
 
-<style>table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}th,td{padding:10px 8px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}th:first-child,td:first-child{text-align:left}thead th{border-bottom:2px solid var(--ink)}td mark{color:inherit;padding:3px 7px;border-radius:5px;background:none;font-weight:700}mark.g{box-shadow:inset 0 0 0 2px var(--m)}mark.b{background:light-dark(#ffd9c2,#6b3010)!important}#reg{min-width:640px}</style>
-<section><div class="w"><h2>권역마다 막히는 단계가 다름</h2>
-<div class="key"><span style="--c:light-dark(#ffd9c2,#6b3010)">가장 불리한 권역</span><span style="--c:var(--m)">가장 유리한 권역(테두리)</span></div>
+<style>.ctl{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 16px}td mark{color:inherit;display:inline-block;margin:-2px -7px;padding:2px 7px;border-radius:5px;background:none;font-weight:700}mark.g{box-shadow:inset 0 0 0 2px var(--m)}td mark.b{background:var(--bad)}#reg{min-width:600px}#reg th:first-child{position:sticky;left:0;background:var(--tint);z-index:1}@media(max-width:700px){#reg th:first-child{white-space:normal;width:104px;min-width:104px;line-height:1.35}#reg{min-width:520px}}@media(min-width:701px){.hint{display:none}}</style>
+<section id="region" class="tint"><div class="w"><h2>권역마다 막히는 단계가 다름</h2>
+<div class="ctl" role="group" aria-label="표에 표시할 성별"><button data-s="0" aria-pressed="true">전체</button><button data-s="1" aria-pressed="false">남자</button><button data-s="2" aria-pressed="false">여자</button></div>
+<div class="key"><span style="--c:var(--bad)">가장 불리한 권역</span><span class="o" style="--c:var(--m)">가장 유리한 권역</span></div>
+<small class="hint">표를 옆으로 밀면 나머지 권역이 보임</small>
 <div class="scroll" tabindex="0" role="region" aria-label="권역별 10개 지표 표"><table id="reg"></table></div>
-<div class="two" style="margin-top:24px"><ul>
-<li><b>수도권:</b> 진입과 취업 유지는 가장 유리하나, 고용이 불안정한 저소득 지속률은 9.7%로 전국(8.8%)보다 높음. 남자는 6.8%로 5개 권역 중 최고임.</li>
-<li><b>중부권:</b> 비수도권 가운데 전반적으로 양호함. 남자의 고소득 진입률(13.1%)과 여자의 고소득 지속률(45.0%)이 전국 최고임.</li></ul><ul>
-<li><b>대경권:</b> 진입기 세 지표와 저소득·취업 지속률이 모두 최하위임. 여자의 고소득 진입률은 5.9%로 가장 낮음.</li>
+<div class="two" style="margin-top:28px"><ul>
+<li><b>수도권:</b> 진입과 취업 유지는 가장 유리하나, 고용이 불안정한 저소득 지속률은 9.7%&#8288;로 전국(8.8%)&#8288;보다 높음. 남자는 6.8%&#8288;로 5개 권역 중 최고임.</li>
+<li><b>중부권:</b> 비수도권 가운데 전반적으로 양호함. 남자의 고소득 진입률(13.1%)&#8288;과 여자의 고소득 지속률(45.0%)&#8288;이 전국 최고임.</li></ul><ul>
+<li><b>대경권:</b> 진입기 세 지표와 저소득·취업 지속률이 모두 최하위임. 여자의 고소득 진입률은 5.9%&#8288;로 가장 낮음.</li>
 <li><b>동남권:</b> 고소득·양질의 일자리 지속률이 가장 낮아 유지가 과제임.</li>
-<li><b>서남권:</b> 고소득 진입률은 8.7%로 최저이나 지속률은 53.4%로 높음. 일자리의 양이 제약 요인일 가능성이 있음.</li></ul></div>
-<p class="note">권역별 수치는 같은 지역에 계속 거주한 청년만 대상임. 전국에는 이동자가 포함되므로 저소득 지속률처럼 전국 값이 모든 권역보다 낮은 경우가 있음. 강원·전북·제주는 원자료의 권역별 결과에 제시되지 않아 제외함. 수도권과 중부권의 양질의 일자리 진입률은 반올림 기준 같은 값이며, 원자료는 수도권을 최고로 표기함.</p></div></section>
+<li><b>서남권:</b> 고소득 진입률은 8.7%&#8288;로 최저이나 지속률은 53.4%&#8288;로 높음. 일자리의 양이 제약 요인일 가능성이 있음.</li></ul></div>
+<p class="note">권역별 수치는 같은 지역에 계속 거주한 청년만 대상임. 전국에는 이동자가 포함되므로 저소득 지속률처럼 전국 값이 모든 권역보다 낮은 경우가 있음. 강원·전북·제주는 원자료의 권역별 결과에 제시되지 않아 제외함. 전체 기준 수도권과 중부권의 양질의 일자리 진입률은 반올림하면 같은 값이며, 원자료는 수도권을 최고로 표기함.</p></div></section>
 
-<style>.ctl{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0}.ctl select,.ctl button{font:inherit;min-height:44px;padding:8px 14px;border:1px solid var(--n);border-radius:8px;background:var(--bg);color:var(--ink)}.ctl select{flex:1 1 260px;max-width:380px}.ctl button{cursor:pointer}.ctl button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.ex{display:grid;grid-template-columns:minmax(90px,170px) 4em minmax(0,1fr);gap:14px 12px;align-items:center}.ex b{text-align:right;font-variant-numeric:tabular-nums}.ex .r{display:grid;gap:2px}.ex .r div{display:flex;align-items:center;gap:8px;font-size:14px;line-height:1.15}
-.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 44px;margin:28px 0 8px}.cmp>div{border-top:3px solid var(--ink);padding:14px 0 18px}.cmp b{font-size:26px;letter-spacing:-.02em}@media(max-width:700px){.cmp{grid-template-columns:minmax(0,1fr)}.ex{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.ex .r{grid-column:1/-1;margin-bottom:10px}}</style>
-<section class="tint"><div class="w"><h2>이동은 기회이나, 방향과 성별에 따라 결과가 갈림</h2>
-<div class="cmp"><div><h3>비수도권 → 수도권: 취업 진입에 강함</h3><b>미취업 탈출률 61.9%</b><p>비수도권에 머문 청년(35.7%)보다 26.2%p 높음. 다만 고소득 진입률의 우위는 2018년 2.8%p에서 2024년 1.0%p로 줄어, 수도권행의 소득상 이점이 약해짐.</p></div>
-<div><h3>수도권 → 비수도권: 고소득 진입은 높고 정착은 낮음</h3><b>진입 10.6%, 취업 지속 69.0%</b><p>고소득 진입률은 남자 14.3%, 여자 6.9%로 두 배 차이임. 8년 취업 지속률은 여자 57.7%, 고소득 지속률은 여자 28.6%로 전 집단 중 최저임.</p></div></div>
-<ul style="margin-bottom:30px"><li>데이터처는 발표 당일 브리핑에서 울산·창원 등 제조업이 강한 지역으로 남자가 주로 이동한 영향으로 설명함(<a href="http://inews24.com/view/9990326">아이뉴스24</a> 보도).</li>
-<li>한 해 동안 수도권과 비수도권 사이를 옮긴 청년 비중은 2.8%에서 2.2%로 감소함.</li>
+<style>#ind{flex:1 1 240px;max-width:340px}.ex{display:grid;grid-template-columns:minmax(90px,150px) 5.6em minmax(0,1fr);gap:16px 16px;align-items:center;margin-top:18px}.ex b{text-align:right;line-height:1.3;font-size:18px}.ex b small{display:block;font-weight:400;font-size:13px}.ex .r{display:grid;gap:3px}.ex .r div{display:flex;align-items:center;gap:8px;font-size:14px;line-height:1.15}.xb{margin-top:44px;padding-top:28px;border-top:2px solid var(--ink)}
+.cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin:24px 0 12px}.cmp>div{border-top:3px solid var(--ink);padding:14px 0 18px}.cmp b{display:block;font-size:26px;line-height:1.35;letter-spacing:-.02em;margin-bottom:6px}@media(max-width:700px){.cmp{grid-template-columns:minmax(0,1fr)}.ex{grid-template-columns:minmax(0,1fr) auto;gap:4px 12px}.ex b small{display:inline;margin-left:6px}.ex .r{grid-column:1/-1;margin-bottom:14px}}</style>
+<section id="move"><div class="w"><h2>이동은 기회이나, 방향과 성별에 따라 결과가 갈림</h2>
+<div class="cmp"><div><h3>비수도권에서 수도권으로: 취업 진입에 강함</h3><b>미취업 탈출률 61.9%</b><p>비수도권에 머문 청년(35.7%)&#8288;보다 26.2%p 높음. 다만 고소득 진입률의 우위는 2018년 2.8%p&#8288;에서 2024년 1.0%p&#8288;로 줄어, 수도권행의 소득상 이점이 약해짐.</p></div>
+<div><h3>수도권에서 비수도권으로: 고소득 진입은 높고 정착은 낮음</h3><b>진입 10.6%, 취업 지속 69.0%</b><p>고소득 진입률은 남자 14.3%, 여자 6.9%&#8288;로 두 배 차이임. 8년 취업 지속률은 여자 57.7%, 고소득 지속률은 여자 28.6%&#8288;로 전 집단 중 최저임.</p></div></div>
+<ul><li>데이터처는 발표 당일 브리핑에서 울산·창원 등 제조업이 강한 지역으로 남자가 주로 이동한 영향으로 설명함(<a href="http://inews24.com/view/9990326">아이뉴스24</a> 보도).</li>
+<li>한 해 동안 수도권과 비수도권 사이를 옮긴 청년 비중은 2.8%&#8288;에서 2.2%&#8288;로 감소함.</li>
 <li>취업이 확정되어 이동한 경우가 섞여 있으므로, 이동이 취업률을 높였다고 단정할 수 없음.</li></ul>
-<h3>10개 지표 직접 비교</h3>
-<div class="ctl"><select id="ind" aria-label="지표 선택"></select><button id="b-mov" aria-pressed="true">이동형태별</button><button id="b-reg" aria-pressed="false">권역별</button></div>
-<div class="key"><span style="--c:var(--m)">남자</span><span style="--c:var(--f)">여자</span><span style="--c:transparent;margin-left:-18px">왼쪽 숫자는 전체(%)</span></div>
-<div class="ex" id="ex" aria-live="polite"></div><p class="note" id="exn"></p></div></section>
+<div class="xb"><h3 id="xh">10개 지표 직접 비교</h3>
+<div class="ctl"><select id="ind" name="indicator" aria-label="지표 선택"></select><button id="b-mov" aria-pressed="true">이동형태별</button><button id="b-reg" aria-pressed="false">권역별</button></div>
+<div class="key"><span style="--c:var(--m)">남자</span><span style="--c:var(--f)">여자</span><span class="x">큰 숫자는 전체(%), 작은 숫자는 전국 대비 차이(%p)</span></div>
+<div class="ex" id="ex"></div><p class="note" id="exn" role="status"></p></div></div></section>
 
-<section><div class="w"><h2>정책적 시사점</h2>
+<section id="policy" class="tint"><div class="w"><h2>정책적 시사점</h2>
 <p><small>아래는 위 수치에 근거한 본 페이지의 해석이며, 국가데이터처의 공식 견해가 아님.</small></p>
-<div class="two" style="margin-top:18px">
+<div class="rows">
 <div><h3>성과지표를 취업에서 상향 이동으로 확장</h3><p>진입 지표가 개선되는 동안 고소득·양질의 일자리 진입률은 7년간 정체됨. 청년 일자리 사업의 평가에 취업 여부뿐 아니라 이후 소득계층 이동과 고용안정 지표를 반영하는 방안 검토 필요.</p></div>
 <div><h3>미취업·저소득 2년 이내 조기 개입</h3><p>벗어나는 비율이 초기에 집중되므로 조기 지원의 여지가 큼. 3년 이상 남은 청년은 구성이 다를 수 있어, 동일 사업의 연장이 아닌 별도 진단과 지원이 필요함.</p></div>
 <div><h3>여자 청년은 진입보다 유지에 초점</h3><p>격차가 가장 큰 단계가 정착기임. 경력 유지 지원의 효과를 단년도 취업률이 아닌 다년 지속률로 점검할 필요가 있음.</p></div>
 <div><h3>비수도권 정착은 권역별로 다른 처방</h3><p>대경권은 진입, 서남권은 고소득 일자리 확대, 동남권은 일자리 유지가 우선 과제로 보임. 비수도권으로 이동한 여자 청년은 고소득 진입과 지속이 모두 여자 전국 평균보다 낮아, 제조업 외 일자리와 정주 여건을 함께 살펴볼 필요가 있음.</p></div>
 </div></div></section>
 
-<section class="tint"><div class="w"><h2>해석 시 유의사항</h2><div class="two"><ul>
+<section id="caveats"><div class="w"><h2>해석 시 유의사항</h2><div class="two"><ul>
 <li><b>취업의 정의가 고용동향과 다름.</b> 국세청 기록상 연간 1개월만 소득이 있어도 등록취업자로 분류함. 통상의 고용률·실업률과 직접 비교할 수 없음.</li>
 <li><b>지속률은 '연속' 기준임.</b> 벗어났다가 되돌아온 청년은 지속자에서 빠지므로, 8년 뒤 실제로 미취업·저소득인 비율은 이보다 높을 수 있음.</li>
 <li><b>연령 폭이 넓음.</b> 22세와 39세가 한 집단에 포함되고 연령별 결과가 없어, 진입 초기와 경력기의 차이를 구분할 수 없음.</li></ul><ul>
@@ -126,13 +136,13 @@ small,.note{font-size:14px;color:var(--sub)}.note{margin-top:16px}a{color:inheri
 <h3 style="margin-top:28px">용어와 출처</h3>
 <ul><li>저소득계층은 중위소득의 2/3 미만, 고소득계층은 1.5배 초과인 등록취업자임. 양질의 일자리계층은 고용이 안정적인 고소득 등록취업자임.</li>
 <li>중부권은 대전·세종·충북·충남, 대경권은 대구·경북, 동남권은 부산·울산·경남, 서남권은 광주·전남임.</li>
-<li>자료: <a href="https://mods.go.kr/board.es?mid=a10301061000&bid=0067&act=view&list_no=448394">국가데이터처 보도자료 원문</a>(전체 청년층 20% 표본 행정자료). 격차, 초기 2년 비중, 미취업 규모 합계는 공표 수치로 직접 계산한 값으로 반올림 오차가 있을 수 있음.</li></ul></div></section>
-<div id="tip"></div>
+<li>자료: <a href="https://mods.go.kr/board.es?mid=a10301061000&amp;bid=0067&amp;act=view&amp;list_no=448394">국가데이터처 보도자료 원문</a>(전체 청년층 20% 표본 행정자료). 격차, 초기 2년 비중, 미취업 규모 합계는 공표 수치로 직접 계산한 값으로 반올림 오차가 있을 수 있음.</li></ul></div></section>
+</main>
+<div id="tip" role="status"></div>
 <script>
 {
 const $=i=>document.getElementById(i),R=['전국','수도권','중부권','대경권','동남권','서남권'];
 const A=['전국','수도권 비이동','비수도권 비이동','수도권행 이동','비수도권행 이동'],B=['전국','수도권 비이동','비수도권 비이동','수→비→수 경험','비→수→비 경험','수도권행 이동','비수도권행 이동'];
-// n 지표명, up 1=높을수록 유리, r 권역별, v 이동형태별 : [전체, 남자, 여자]
 const D=[
 {n:'미취업 지속률',up:0,l:1,r:[[16.2,16.5,18.7,19.8,18.5,18.0],[13.0,13.3,16.4,17.8,15.8,15.9],[18.4,18.6,19.9,21.2,20.1,19.5]],v:[[16.2,16.5,18.0,7.6,7.8,7.2,13.0],[13.0,13.3,15.4,5.1,5.8,3.4,10.1],[18.4,18.6,19.6,10.7,10.3,11.5,15.5]]},
 {n:'미취업 탈출률',up:1,r:[[37.1,37.6,36.0,34.1,35.4,35.5],[39.2,39.7,38.5,35.7,37.7,36.6],[35.4,35.9,34.3,32.7,33.7,34.7]],v:[[37.1,37.6,35.7,61.9,47.2],[39.2,39.7,37.6,64.4,50.4],[35.4,35.9,34.2,59.4,44.1]]},
@@ -144,37 +154,47 @@ const D=[
 {n:'취업 지속률',up:1,l:1,r:[[77.1,79.8,78.3,73.3,74.7,75.2],[83.3,85.6,85.4,80.4,82.1,81.4],[69.1,72.9,68.6,63.8,64.7,67.1]],v:[[77.1,79.8,74.9,73.5,71.4,75.9,69.0],[83.3,85.6,81.9,78.2,76.4,80.6,77.6],[69.1,72.9,65.4,66.1,62.8,68.8,57.7]]},
 {n:'고소득 지속률',up:1,l:1,r:[[50.5,50.5,53.2,53.5,49.5,53.4],[54.2,54.9,55.7,56.6,51.9,57.0],[40.9,41.0,45.0,42.8,41.2,42.7]],v:[[50.5,50.5,51.4,45.2,46.7,49.4,42.6],[54.2,54.9,54.2,49.9,49.8,53.7,47.3],[40.9,41.0,42.3,33.8,36.0,36.8,28.6]]},
 {n:'양질의 일자리 지속률',up:1,l:1,r:[[51.0,50.9,53.7,54.0,49.9,53.8],[54.9,55.5,56.4,57.3,52.5,57.6],[40.9,41.1,45.2,42.9,41.1,42.9]],v:[[51.0,50.9,51.9,45.5,47.7,50.0,43.3],[54.9,55.5,54.9,50.5,51.1,54.6,48.5],[40.9,41.1,42.4,33.6,35.8,36.7,28.5]]}];
-const f=x=>x.toFixed(1),tip=$('tip');
-// 선 차트: s=[{n,c,d,w}], x 라벨, 세로 범위, 끝 라벨
-function line(el,s,xs,lo,hi,o={}){
- const draw=()=>{const W=el.clientWidth,H=+el.getAttribute('height');if(!W)return;
- const L=o.l??6,Rr=o.r??44,T=16,Bm=26,X=i=>L+i*(W-L-Rr)/(xs.length-1),Y=v=>T+(hi-v)*(H-T-Bm)/(hi-lo);
- let h='';for(const g of o.g||[])h+=`<line x1="${L}" x2="${W-Rr}" y1="${Y(g)}" y2="${Y(g)}" stroke="${o.gc||'var(--line)'}"/>`+(o.gl?`<text x="0" y="${Y(g)+4}" font-size="13">${g}</text>`:'');
- xs.forEach((x,i)=>{if(i%(o.st||1)==0)h+=`<text x="${X(i)}" y="${H-5}" font-size="13" text-anchor="${i==0?'start':i==xs.length-1&&Rr<20?'end':'middle'}">${x}</text>`});
- for(const q of s){h+=`<polyline fill="none" stroke="${q.c}" stroke-width="${q.w||2}" stroke-linejoin="round" points="${q.d.map((v,i)=>X(i)+','+Y(v)).join(' ')}"/>`;
-  const e=q.d.length-1;h+=`<circle cx="${X(e)}" cy="${Y(q.d[e])}" r="4" fill="${q.c}"/><text x="${X(e)+9}" y="${Y(q.d[e])+5}" font-size="${o.fs||14}" font-weight="600">${o.name?q.n+' ':''}${f(q.d[e])}</text>`;
-  if(o.first)h+=`<text x="${X(0)}" y="${Y(q.d[0])-8}" font-size="13">${f(q.d[0])}</text>`}
- h+=`<line class="cr" y1="${T}" y2="${H-Bm}" stroke="var(--ink)" stroke-dasharray="3 3" visibility="hidden"/>`;el.innerHTML=h;
- const cr=el.querySelector('.cr');
- el.onpointermove=e=>{const b=el.getBoundingClientRect(),i=Math.max(0,Math.min(xs.length-1,Math.round((e.clientX-b.left-L)/((W-L-Rr)/(xs.length-1)))));cr.setAttribute('x1',X(i));cr.setAttribute('x2',X(i));cr.setAttribute('visibility','visible');
-  tip.textContent=(o.full?o.full[i]:xs[i])+'\n'+s.map(q=>q.n+' '+f(q.d[i])+'%').join('\n');tip.style.display='block';tip.style.left=Math.max(8,Math.min(innerWidth-tip.offsetWidth-8,e.clientX+14))+'px';tip.style.top=Math.max(8,e.clientY-tip.offsetHeight-10)+'px'};
- el.onpointerleave=()=>{tip.style.display='none';cr.setAttribute('visibility','hidden')}};
- const ro=new ResizeObserver(draw);ro.observe(el)}
-const Y8=[2017,2018,2019,2020,2021,2022,2023,2024];
-line($('hero'),[{n:'취업',c:'var(--ink)',w:3,d:[100,93.5,89.0,85.5,82.8,80.7,78.9,77.1]},{n:'고소득',c:'var(--ink)',w:3,d:[100,82.8,72.5,65.4,60.5,56.2,53.0,50.5]},{n:'저소득',c:'var(--ink)',w:3,d:[100,66.1,48.0,37.1,29.9,24.8,21.4,18.9]}],Y8.map(y=>"'"+(y%100)),0,100,{r:104,l:32,g:[0,25,50,75,100],gl:1,gc:'light-dark(#3a98cc,#2b6a92)',name:1,fs:17,full:Y8.map(y=>y+'년')});
 const S=[['미취업 탈출률',28,46,[35.1,35.6,34.6,38.1,39.1,37.1,37.1],[40.4,40.7,39.4,42.0,42.7,39.3,39.2],[31.9,32.4,31.6,35.4,36.7,35.5,35.4]],['취업 이탈률',2,10,[6.5,6.2,6.1,5.4,4.8,4.8,4.7],[4.8,4.5,4.6,4.1,3.7,3.7,3.8],[8.5,8.1,8.0,7.0,6.2,6.0,5.8]],['고소득 진입률',4,15,[9.9,9.7,10.0,9.8,9.8,9.6,9.7],[13.1,12.7,12.9,12.4,12.8,12.2,12.0],[6.9,6.9,7.4,7.3,7.1,7.3,7.6]],['양질의 일자리 진입률',4,15,[9.2,9.1,9.4,9.2,9.2,9.2,9.2],[11.8,11.6,11.8,11.5,11.7,11.4,11.2],[6.6,6.6,7.1,7.0,6.9,7.1,7.4]]];
-$('sm').innerHTML=S.map((s,i)=>`<div><h3>${s[0]} <small>(%)</small></h3><svg id="s${i}" height="220" role="img" aria-label="${s[0]} 전체 ${s[3][0]}%에서 ${s[3][6]}%로 변화"></svg></div>`).join('');
-S.forEach((s,i)=>line($('s'+i),[{n:'전체',c:'var(--n)',d:s[3]},{n:'남자',c:'var(--m)',d:s[4]},{n:'여자',c:'var(--f)',d:s[5]}],Y8.slice(1).map(y=>"'"+(y%100)),s[1],s[2],{first:1,st:2,full:Y8.slice(1).map(y=>y+'년')}));
 const Z=[['미취업에서 벗어난 비율',[36.5,28.5,22.9,21.4,19.0,16.0,13.4]],['저소득계층에서 벗어난 비율',[33.9,27.3,22.7,19.4,17.0,13.9,11.5]]];
-$('haz').innerHTML=Z.map(z=>`<div><h3>${z[0]} <small>(%)</small></h3><div class="yr">${z[1].map((v,i)=>`<span>${2018+i}년</span><div><i class="${i<2?'hot':''}" style="width:${v*2.2}%"></i>${f(v)}</div>`).join('')}</div></div>`).join('');
+const f=x=>x.toFixed(1),sg=x=>(x>0.04?'+':x<-0.04?'-':'±')+f(Math.abs(x)),tip=$('tip');
+const show=(t,x,y)=>{tip.textContent=t;tip.classList.add('on');tip.style.transform=`translate(${Math.max(8,Math.min(innerWidth-tip.offsetWidth-8,x+14))}px,${Math.max(8,Math.min(innerHeight-tip.offsetHeight-8,y-tip.offsetHeight-12))}px)`},hide=()=>tip.classList.remove('on');
+addEventListener('keydown',e=>e.key=='Escape'&&hide());
+// 선 차트. s=[{n 이름,c 색,d 값}]
+function line(el,s,xs,lo,hi,o={}){
+ let X,Y,W,H,i=-1;const L=o.l??6,Rr=o.r,T=o.t??18,Bm=26;
+ const draw=()=>{W=el.clientWidth;H=+el.getAttribute('height');if(!W)return;
+ X=k=>L+k*(W-L-Rr)/(xs.length-1);Y=v=>T+(hi-v)*(H-T-Bm)/(hi-lo);
+ let h='';for(const g of o.g||[])h+=`<line x1="${L}" x2="${W-Rr}" y1="${Y(g)}" y2="${Y(g)}" stroke="${o.gc}"/><text x="0" y="${Y(g)+4}" font-size="13">${g}</text>`;
+ const st=o.st||(W<420?7:1);xs.forEach((x,k)=>{if(k%st==0)h+=`<text x="${X(k)}" y="${H-5}" font-size="13" text-anchor="${k?'middle':'start'}">${st==7?"20"+x.slice(1):x}</text>`});
+ for(const q of s){const e=q.d.length-1;h+=`<polyline fill="none" stroke="${q.c}" stroke-width="${q.w||2}" stroke-linejoin="round" stroke-linecap="round" points="${q.d.map((v,k)=>X(k)+','+Y(v)).join(' ')}"/><circle cx="${X(e)}" cy="${Y(q.d[e])}" r="4" fill="${q.c}"/><text x="${X(e)+10}" y="${Y(q.d[e])+5}" font-size="${o.fs||14}" font-weight="600">${q.n} ${f(q.d[e])}</text>`;
+  if(o.first)h+=`<text x="${X(0)}" y="${Y(q.d[0])-9}" font-size="13">${f(q.d[0])}</text>`}
+ h+=`<g class="cr" visibility="hidden"><line y1="${T}" y2="${H-Bm}" stroke="var(--ink)" stroke-dasharray="3 3"/>${s.map(q=>`<circle r="5" fill="${q.c}" stroke="var(--bg)" stroke-width="2"/>`).join('')}</g>`;el.innerHTML=h};
+ const at=(k,x,y)=>{i=k;const g=el.querySelector('.cr'),l=g.firstChild;g.setAttribute('visibility','visible');l.setAttribute('x1',X(k));l.setAttribute('x2',X(k));s.forEach((q,j)=>{const c=g.children[j+1];c.setAttribute('cx',X(k));c.setAttribute('cy',Y(q.d[k]))});
+  show(`20${xs[k].slice(1)}년\n`+s.map(q=>q.n+' '+f(q.d[k])+'%').join('\n'),x,y)},off=()=>{hide();el.querySelector('.cr')?.setAttribute('visibility','hidden')};
+ el.addEventListener('pointermove',e=>{const b=el.getBoundingClientRect();at(Math.max(0,Math.min(xs.length-1,Math.round((e.clientX-b.left-L)/((W-L-Rr)/(xs.length-1))))),e.clientX,e.clientY)});
+ el.addEventListener('pointerleave',off);el.addEventListener('blur',off);
+ el.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;e.preventDefault();el.scrollIntoView({block:'nearest',behavior:'instant'});const k=i<0?(d>0?0:xs.length-1):Math.max(0,Math.min(xs.length-1,i+d)),b=el.getBoundingClientRect();at(k,b.left+X(k),b.top+120)});
+ const ro=new ResizeObserver(draw);ro.observe(el)}
+const Y8=[17,18,19,20,21,22,23,24].map(y=>"'"+y);
+line($('hero'),[['취업',[100,93.5,89.0,85.5,82.8,80.7,78.9,77.1]],['고소득',[100,82.8,72.5,65.4,60.5,56.2,53.0,50.5]],['저소득',[100,66.1,48.0,37.1,29.9,24.8,21.4,18.9]]].map(a=>({n:a[0],c:'var(--ink)',w:3,d:a[1]})),Y8,0,100,{r:108,l:34,g:[0,25,50,75,100],gc:'light-dark(#3a98cc,#2b6a92)',fs:17});
+const G=[['1. 진입',[0,1,2]],['2. 진입 진행',[3,4]],['3. 성장',[5,6]],['4. 정착',[7,8,9]]];
+$('st').innerHTML=G.map(g=>`<div><h3>${g[0]}</h3><dl>${g[1].map(k=>{const d=D[k],[t,m,w]=d.r.map(q=>q[0]);return`<dt>${d.n}<b>${f(t)}%</b></dt><dd><div class="db" aria-hidden="true"><u style="left:${Math.min(m,w)}%;width:${Math.abs(m-w)}%"></u><i style="--c:var(--m);left:${m}%"></i><i style="--c:var(--f);left:${w}%"></i></div><small>남자 ${f(m)}, 여자 ${f(w)}</small></dd>`}).join('')}</dl></div>`).join('');
+$('sm').innerHTML=S.map((s,i)=>`<div><h3>${s[0]} <small>(%)</small></h3><svg id="s${i}" height="230" role="img" tabindex="0" aria-label="${s[0]}. 전체 2018년 ${s[3][0]}%, 2024년 ${s[3][6]}%. 좌우 화살표로 연도별 값 확인"></svg></div>`).join('');
+S.forEach((s,i)=>line($('s'+i),[{n:'전체',c:'var(--n)',d:s[3]},{n:'남자',c:'var(--m)',d:s[4]},{n:'여자',c:'var(--f)',d:s[5]}],Y8.slice(1),s[1],s[2],{first:1,st:2,r:76}));
+$('ts').innerHTML='<thead><tr><th scope="col">지표(%)</th>'+Y8.slice(1).map(y=>`<th scope="col">20${y.slice(1)}</th>`).join('')+'</tr></thead><tbody>'+S.map(s=>['전체','남자','여자'].map((g,j)=>`<tr><th scope="row">${s[0]}, ${g}</th>${s[3+j].map(v=>`<td>${f(v)}</td>`).join('')}</tr>`).join('')).join('')+'</tbody>';
+$('haz').innerHTML=Z.map(z=>`<div><h3>${z[0]} <small>(%)</small></h3><div class="yr">${z[1].map((v,i)=>`<span>${2018+i}년</span><div><i class="${i<2?'hot':''}" style="width:${v*2.2}%"></i><b>${f(v)}</b></div>`).join('')}</div></div>`).join('');
 const gp=D.map(d=>{const q=d.r[0].slice(1);return[d.n,Math.abs(d.r[1][0]-d.r[2][0]),Math.max(...q)-Math.min(...q)]});
-$('gap').innerHTML=gp.map(g=>`<span>${g[0]}</span><div class="r">${[[g[1],'ink','남녀'],[g[2],'n','권역']].map(k=>`<div><div class="bar" title="${k[2]} ${f(k[0])}%p" style="--c:var(--${k[1]});width:${k[0]/14.2*82}%"></div>${f(k[0])}</div>`).join('')}</div>`).join('');
-$('reg').innerHTML='<thead><tr><th scope="col">지표(전체, %)</th>'+R.map(r=>`<th scope="col">${r}</th>`).join('')+'</tr></thead><tbody>'+D.map((d,k)=>{const q=d.r[0].slice(1),hi=Math.max(...q),lo=Math.min(...q),g=d.up?hi:lo,b=d.up?lo:hi;return`<tr><td>${d.n}</td>`+d.r[0].map((v,i)=>`<td>${i&&v==g&&!(k==6&&i==2)?`<mark class="g">${f(v)}</mark>`:i&&v==b?`<mark class="b">${f(v)}</mark>`:f(v)}</td>`).join('')+'</tr>'}).join('')+'</tbody>';
+$('gap').innerHTML=gp.map(g=>`<span>${g[0]}</span><div class="r">${[[g[1],'ink'],[g[2],'n']].map(k=>`<div><div class="bar" style="--c:var(--${k[1]});width:${k[0]/14.2*84}%"></div>${f(k[0])}</div>`).join('')}</div>`).join('');
+const reg=j=>{$('reg').innerHTML='<thead><tr><th scope="col">지표(%)</th>'+R.map(r=>`<th scope="col">${r}</th>`).join('')+'</tr></thead><tbody>'+D.map((d,k)=>{const q=d.r[j].slice(1),hi=Math.max(...q),lo=Math.min(...q),g=d.up?hi:lo,b=d.up?lo:hi;return`<tr><th scope="row">${d.n}</th>`+d.r[j].map((v,i)=>`<td>${i&&v==g&&!(j==0&&k==6&&i==2)?`<mark class="g" title="가장 유리">${f(v)}</mark>`:i&&v==b?`<mark class="b" title="가장 불리">${f(v)}</mark>`:f(v)}</td>`).join('')+'</tr>'}).join('')+'</tbody>'};
+const sb=[...document.querySelectorAll('[data-s]')];sb.forEach(b=>b.onclick=()=>{sb.forEach(x=>x.setAttribute('aria-pressed',x==b));reg(+b.dataset.s)});reg(0);
 const ind=$('ind');let mv=1;ind.innerHTML=D.map((d,i)=>`<option value="${i}">${d.n}</option>`).join('');ind.value=7;
 const ex=()=>{const d=D[+ind.value],t=mv?d.v:d.r,n=mv?(d.l?B:A):R,mx=Math.max(...t.flat());
- $('ex').innerHTML=n.map((x,i)=>`<span>${x}</span><b>${f(t[0][i])}</b><div class="r">${[1,2].map(j=>`<div><div class="bar" title="${x} ${j==1?'남자':'여자'} ${f(t[j][i])}%" style="--c:var(--${j==1?'m':'f'});width:${t[j][i]/mx*82}%"></div>${f(t[j][i])}</div>`).join('')}</div>`).join('');
- $('exn').textContent=(d.l?'2017년 해당 집단이 2024년까지 8년 연속 같은 상태를 유지한 비율. ':'2023년 해당 집단 가운데 2024년에 상태가 바뀐 비율. ')+(d.up?'높을수록 유리함.':'낮을수록 유리함.');
+ $('ex').innerHTML=n.map((x,i)=>`<span>${x}</span><b>${f(t[0][i])}<small>${i?sg(t[0][i]-t[0][0]):'기준'}</small></b><div class="r">${[1,2].map(j=>`<div><div class="bar" style="--c:var(--${j==1?'m':'f'});width:${t[j][i]/mx*84}%"></div>${f(t[j][i])}</div>`).join('')}</div>`).join('');
+ $('exn').textContent=d.n+': '+(d.l?'2017년 해당 집단이 2024년까지 8년 연속 같은 상태를 유지한 비율. ':'2023년 해당 집단 가운데 2024년에 상태가 바뀐 비율. ')+(d.up?'높을수록 유리함.':'낮을수록 유리함.');
  $('b-mov').setAttribute('aria-pressed',!!mv);$('b-reg').setAttribute('aria-pressed',!mv)};
-ind.onchange=ex;$('b-mov').onclick=()=>{mv=1;ex()};$('b-reg').onclick=()=>{mv=0;ex()};ex();window.__gp=gp;
+ind.onchange=ex;$('b-mov').onclick=()=>{mv=1;ex()};$('b-reg').onclick=()=>{mv=0;ex()};ex();
+// 현재 읽는 구역을 목차에 표시
+const nv=[...document.querySelectorAll('nav a')],bar=document.querySelector('nav .w'),io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){nv.forEach(a=>{const on=a.hash=='#'+e.target.id;on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');if(on)bar.scrollLeft=a.offsetLeft-bar.offsetLeft-40})}},{rootMargin:'-20% 0px -75% 0px'});
+document.querySelectorAll('main section').forEach(s=>io.observe(s));
 }
 </script></body></html>
